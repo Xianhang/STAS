@@ -1,4 +1,4 @@
-# STAS: Steering Video Diffusion Transformers with Massive Activations
+# Steering Video Diffusion Transformers with Massive Activations
 
 ### [Project Page](https://xianhang.github.io/webpage-STAS/) | [Paper](https://arxiv.org/abs/2603.17825)
 
